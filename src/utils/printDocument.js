@@ -239,7 +239,7 @@ export function generatePrintHtml(elementId, options = {}) {
             height: 460px !important;
             max-width: 80% !important;
             max-height: 80% !important;
-            background-image: url('${KP_LOGO_BASE64}') !important;
+            background-image: none !important;
             background-repeat: no-repeat !important;
             background-position: center center !important;
             background-size: contain !important;
