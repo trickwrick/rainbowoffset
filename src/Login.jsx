@@ -17,8 +17,8 @@ import { saveSession, tryLegacyLogin, getLegacyAdminUser } from './utils/authSes
 import { getDefaultRoute } from './utils/permissions';
 
 const DEFAULT_ADMIN = {
-  email: 'RainbowOffset@gmail.com',
-  password: 'RainbowOffset@123',
+  email: 'Rainbowoffset11acc@gmail.com',
+  password: 'TW@#rainbow11',
 };
 
 const Login = () => {

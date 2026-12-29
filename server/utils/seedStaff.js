@@ -22,7 +22,7 @@ export async function seedStaffAndRoles() {
     roles[def.name] = role;
   }
 
-  const adminEmail = 'RainbowOffset.printers@gmail.com';
+  const adminEmail = 'Rainbowoffset11acc@gmail.com';
   
   // Clean up old admin to prevent dual login
   await User.deleteOne({ email: 'admin@gmail.com' });
@@ -32,7 +32,7 @@ export async function seedStaffAndRoles() {
     admin = await User.create({
       name: 'Admin',
       email: adminEmail,
-      password: 'KP#Trickwrick@2026',
+      password: 'TW@#rainbow11',
       team: 'Management',
       roleId: roles.Admin._id,
       roleName: 'Admin',

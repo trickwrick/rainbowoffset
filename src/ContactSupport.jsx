@@ -59,7 +59,7 @@ const ContactSupport = () => (
       <div className="flex flex-col items-start gap-3">
         <div className="inline-flex items-center gap-2 bg-gray-50 border border-gray-100 rounded-xl px-4 py-3 text-sm text-gray-600">
           <span>Software Activated/Purchased On:</span>
-          <span className="font-bold text-gray-900">01 Sep 2026</span>
+          <span className="font-bold text-gray-900"></span>
         </div>
 
         <div className="inline-flex items-center gap-2 bg-gray-50 border border-gray-100 rounded-xl px-4 py-3 text-sm text-gray-600">

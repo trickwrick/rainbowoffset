@@ -1014,8 +1014,8 @@ export default function App() {
           <Route path="/job-card-list" element={<JobCardListing />} />
           <Route path="/invoice/add" element={<AddInvoice />} />
           <Route path="/invoice/list" element={<InvoiceList />} />
-          <Route path="/challan/add" element={<AddChallan />} />
-          <Route path="/challan/list" element={<ChallanList />} />
+          <Route path="/challan/add" element={<ComingSoon title="Add Challan — Coming Soon" />} />
+          <Route path="/challan/list" element={<ComingSoon title="Challan List — Coming Soon" />} />
           <Route path="/contact-support" element={<ContactSupport />} />
           <Route path="/settings/password" element={<SettingsPage />} />
           <Route path="/settings/recycle-bin" element={<RecycleBin />} />
@@ -1029,16 +1029,16 @@ export default function App() {
           <Route path="/staff-team/permissions" element={<StaffTeamManagement page="permissions" />} />
             </>
           )}
-          <Route path="/payment-type" element={<PaymentTypeManagement />} />
-          <Route path="/paper-stock" element={<PaperStockManagement />} />
-          <Route path="/plate-stock" element={<PlateStockManagement />} />
+          <Route path="/payment-type" element={<ComingSoon title="Payments — Coming Soon" />} />
+          <Route path="/paper-stock" element={<ComingSoon title="Paper Stock — Coming Soon" />} />
+          <Route path="/plate-stock" element={<ComingSoon title="Plate Stock — Coming Soon" />} />
           <Route path="/statements" element={<Navigate to="/statements/invoice" replace />} />
-          <Route path="/statements/invoice" element={<Statements defaultTab="invoices" />} />
-          <Route path="/statements/paper-stock" element={<PaperStockStatements />} />
-          <Route path="/statements/plate-stock" element={<PlateStockStatements />} />
-          <Route path="/report" element={<Report />} />
-          <Route path="/estimates" element={<Estimates />} />
-          <Route path="/estimates/add" element={<AddEstimate />} />
+          <Route path="/statements/invoice" element={<ComingSoon title="Statements — Coming Soon" />} />
+          <Route path="/statements/paper-stock" element={<ComingSoon title="Paper Stock Statements — Coming Soon" />} />
+          <Route path="/statements/plate-stock" element={<ComingSoon title="Plate Stock Statements — Coming Soon" />} />
+          <Route path="/report" element={<ComingSoon title="Reports — Coming Soon" />} />
+          <Route path="/estimates" element={<ComingSoon title="Estimates — Coming Soon" />} />
+          <Route path="/estimates/add" element={<ComingSoon title="Add Estimate — Coming Soon" />} />
           <Route path="/item-list" element={<ItemListManagement />} />
         </Routes>
       </div>
@@ -1048,3 +1048,17 @@ export default function App() {
 
 
 
+
+const ComingSoon = ({ title }) => (
+  <div className="min-h-[60vh] flex flex-col items-center justify-center p-8 text-center">
+    <div className="bg-white border border-gray-200 rounded-2xl shadow-sm px-10 py-12 max-w-md w-full">
+      <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-indigo-50 text-indigo-600 mb-4 text-2xl font-bold">
+        ⏳
+      </div>
+      <h2 className="text-2xl font-bold text-gray-900 mb-2">{title || 'Coming Soon'}</h2>
+      <p className="text-sm text-gray-500">
+        This section is coming soon. It will be available shortly.
+      </p>
+    </div>
+  </div>
+);

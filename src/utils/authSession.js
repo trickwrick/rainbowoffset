@@ -21,7 +21,7 @@ export const clearSession = () => {
 export const getLegacyAdminUser = () => ({
   id: 'local-admin',
   name: 'Admin',
-  email: 'RainbowOffset@gmail.com',
+  email: 'Rainbowoffset11acc@gmail.com',
   roleName: 'Admin',
   team: 'Management',
   permissions: fullPermissions(),
@@ -29,7 +29,7 @@ export const getLegacyAdminUser = () => ({
 
 export const tryLegacyLogin = (email, password) => {
   const storedAdmin = JSON.parse(localStorage.getItem('adminAuth') || 'null');
-  const fallback = storedAdmin || { email: 'RainbowOffset@gmail.com', password: 'RainbowOffset@123' };
+  const fallback = storedAdmin || { email: 'Rainbowoffset11acc@gmail.com', password: 'TW@#rainbow11' };
   if (email === fallback.email && password === fallback.password) {
     const user = getLegacyAdminUser();
     saveSession(user);
