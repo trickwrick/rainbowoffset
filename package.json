@@ -1,0 +1,51 @@
+{
+  "name": "rainbowoffset-printers",
+  "private": true,
+  "version": "0.0.1",
+  "description": "RAINBOWOFFSET PRINTERS CRM Web Application",
+  "author": "RAINBOWOFFSET PRINTERS",
+  "repository": "https://github.com/RAHUL-RATHORR/crm-",
+  "type": "module",
+  "scripts": {
+    "dev": "node --use-system-ca server/server.js",
+    "build": "next build --webpack",
+    "lint": "echo \"No linting\"",
+    "start": "node --use-system-ca server/server.js"
+  },
+  "dependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/node": "^7.29.0",
+    "@babel/preset-react": "^7.28.5",
+    "@tailwindcss/postcss": "^4.3.2",
+    "cors": "^2.8.6",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "html2canvas": "^1.4.1",
+    "html2pdf.js": "^0.14.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.7.0",
+    "mongodb": "^7.4.0",
+    "mongoose": "^9.4.1",
+    "next": "^16.2.10",
+    "puppeteer-core": "^25.14.0",
+    "react": "^19.2.4",
+    "react-datepicker": "^9.1.0",
+    "react-dom": "^19.2.4",
+    "react-is": "^19.2.7",
+    "react-router-dom": "^7.13.2",
+    "recharts": "^3.8.1",
+    "tailwindcss": "^4.2.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "concurrently": "^10.0.3",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^17.4.0",
+    "wait-on": "^9.0.10"
+  }
+}
