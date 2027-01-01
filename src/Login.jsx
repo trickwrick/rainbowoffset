@@ -171,7 +171,7 @@ const Login = () => {
 
         <div className="w-full max-w-md relative z-10">
           <div className="lg:hidden flex items-center justify-center gap-3 mb-8">
-            <img src="/logo.png" alt="RAINBOWOFFSET PRINTERS Logo" className="h-12 w-auto drop-shadow-md" />
+            <img src="/logo.png" alt="RAINBOWOFFSET PRINTERS Logo" className="h-16 w-auto drop-shadow-md" />
             <div className="flex flex-col">
               <span className="text-2xl font-black text-gray-900 tracking-tight leading-none drop-shadow-sm">RainbowOffset</span>
               <span className="text-[12px] font-bold text-gray-500 uppercase tracking-[0.2em] mt-0.5">Printers</span>
